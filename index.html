@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfoli_Yaiza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<style>
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.container{
+width: 100vw;
+height: 100vh;
+display: flex;
+grid-template-areas:
+'un dos';
+grid-template-columns: repeat(2,1fr);
+}
+
+.un{
+grid-area: un;
+width: 50vw;
+height: 100vh;
+display: grid;x
+grid-template-columns: 25% 50% 25% ;
+grid-template-rows:1fr 10% 1fr 1fr 10% 1fr;
+}
+#cercle1{
+grid-area: 1/1/2/2;
+}
+#top1{
+grid-area: 1/2/2/3;
+}
+#cercle2{
+grid-area: 1/3/2/4;
+}
+#left1{
+grid-area: 2/1/3/2;
+}
+#right1{
+grid-area: 2/3/3/4;
+}
+#cercle3{
+grid-area: 3/1/4/2;
+}
+#bottom1{
+grid-area: 3/2/4/3;
+}
+#cercle4{
+grid-area: 3/3/4/4;
+}
+#cercle5{
+grid-area: 4/1/5/2;
+}
+#top2{
+grid-area: 4/2/5/3;
+}
+#cercle6{
+grid-area: 4/3/5/4;
+}
+#left2{
+grid-area: 5/1/6/2;
+}
+#right2{
+grid-area: 5/3/6/4;
+}
+#cercle7{
+grid-area: 6/1/8/2;
+}
+#bottom2{
+grid-area: 6/2/8/3;
+}
+#cercle8{
+grid-area: 6/3/8/4;
+}
+
+#top1, #top2, #bottom1, #bottom2{
+background-color: #A100FF;
+width: 100%;
+height: 100%;
+}
+#left1, #left2, #right1, #right2{
+background-color:#FFA600;
+width: 100%;
+height: 100%;
+}
+#cercle1, #cercle3{
+    justify-content: left;
+}
+#cercle2, #cercle4{
+    justify-content: right;
+}
+#cercle1, #cercle4, #cercle5, #cercle8{
+background-color:#00FFA1;
+width: 100%;
+height: 100%;
+border-radius: 100%;
+}
+#cercle3, #cercle2, #cercle6, #cercle7{
+background-color:#FF00B2;
+width: 100%;
+height: 100%;
+border-radius: 100%;
+}
+.dos{
+background-color: #A100FF;
+width: 100%;
+height: 100%;
+}
+.titol{
+padding: 20px 0 0 40px;
+font-size: 120px;
+width: 100%;
+height: 25%;
+color: white;
+}
+.subtitol {
+padding: 20px 0 0 40px;
+letter-spacing: 10pt;
+font-size: 70px;
+width: 100%;
+height: 25%;     
+color: white;
+}
+.proyectos{
+padding: 20px 0 0 40px;
+letter-spacing: 2pt;
+line-height: 70px;
+font-size: 40px;
+color: white;
+display: grid;
+grid-template-columns: repeat(2,1fr);
+grid-template-rows: repeat(4,1fr);
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+@media (min-width: 481px) and (max-width: 1024px) {
+        .container{
+            width: 100%;
+            height: 100%;
+            flex-direction: column;
+            height: 200vh;
+        }
+        .un{
+            width: 100%;
+            height: 100vh;
+        }
+        .dos{
+           width: 100%;
+           height: 100vh; 
+        }
+        .titol{
+        padding: 20px 0 0 40px;
+        font-size: 90px;
+        width: 40%;
+        height: 10%;
+        color: white;
+        }
+        .subtitol {
+        padding: 20px 0 0 40px;
+        line-height: 200px;
+        letter-spacing: 5pt;
+        font-size: 50px;
+        width: 80%;
+        height: 25%;     
+        color: white;
+        }
+        .proyectos{
+        padding: 20px 0 0 40px;
+        padding-top: 10%;
+        line-height: 70px;
+        font-size: 40px;
+        width: 100%;
+        height: 25%;
+        color: white;
+        }
+    }
+        @media (max-width: 480px){
+        .container{
+            flex-direction: column;
+            height: 200vh;
+        }
+        .un,
+        .dos{
+            width: 100%;
+            height: 100%;
+            flex-grow: 1;
+        }
+        .titol{
+        padding: 20px 0 0 40px;
+        font-size: 50px;
+        line-height: 150px;
+        width: 30%;
+        height: 10%;
+        color: white;
+        }
+        .subtitol {
+        padding: 20px 0 0 40px;
+        padding-top: 10%;
+        letter-spacing: 3pt;
+        line-height: 100px;
+        font-size: 30px;
+        width: 80%;
+        height: 15%;     
+        color: white;
+        }
+        .proyectos{
+        padding: 20px 0 0 40px;
+        padding-top: 10%;
+        line-height: 70px;
+        font-size: 30px;
+        width: 100%;
+        height: 25%;
+        color: white;
+        }
+        }
+</style>
+<body>
+<div class="container">
+<div class="un">
+        <div id="cercle1"></div>
+        <div id="top1"></div>
+        <div id="cercle2"></div>
+        <div id="cercle3"></div>
+        <div id="bottom1"></div>
+        <div id="cercle4"></div>
+        <div id="right1"></div>
+        <div id="left1"></div>
+
+        <div id="cercle5"></div>
+        <div id="top2"></div>
+        <div id="cercle6"></div>
+        <div id="cercle7"></div>
+        <div id="bottom2"></div>
+        <div id="cercle8"></div>
+        <div id="right2"></div>
+        <div id="left2"></div>
+    </div>
+<div class="dos">
+    <div class="titol">PORTFOLI</div>
+    <div class="subtitol">YGJ</div>
+    <div class="proyectos">
+    <div class="p1">
+        <a href="https://yaizagarcia56.github.io/P1/">P1</a></div>
+    <div class="p2">
+        <a href="https://yaizagarcia56.github.io/p2dg2526/">P2</a></div>
+    <div class="p3">
+        <a href="https://yaizagarcia56.github.io/P3_yaiza/">P3</a></div>
+    <div class="p4">
+        <a href="https://yaizagarcia56.github.io/P5_Poema/">P4</a></div>
+    <div class="p5">
+        <a href="https://yaizagarcia56.github.io/p6_flexible-visual-systems/">P5</a></div>
+    <div class="p6">
+        <a href="https://yaizagarcia56.github.io/p7_grids_from_graphic_2/">P6</a></div>
+    <div class="p7">
+        <a href="https://yaizagarcia56.github.io/p8_display_grid_template/">P7</a></div>
+    <div class="p8">
+        <a href="https://yaizagarcia56.github.io/P9_grid_calendari_gener/">P8</a></div>
+    </div>
+</div>
+</div>
+
+
+</div>
+    
+
+</body>
+</html>
